@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap');
+@font-face {
+    font-family: Fonte daora dos aliens;
+    src: url(/rascunho2/fontes/aliendude.ttf);
+}
+h2{
+    font-family: Fonte daora dos aliens;
+    color: blue;
+    font-size: 50px;
+}
+h1{
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "YEAR" 1979;
+}

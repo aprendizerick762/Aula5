@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* faz com que padding e borda sejam incluidos no calculo da largura/altura, box-sizing: border-box faz com que o tamanho total dos elementos inclua o padding e a borda, evitando alterações indesejadas na largura e altura.*/
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    /*Mudar a Fonte*/
+    line-height: 1.6; /*Distancia das linhas*/
+    /*color: rgb(0, 0, 0);*/ /*Cor das Letras*/
+    color: #333;
+    background-color: #f4f4f4; /*cor do fundo*/
+    padding: 20px; /*Gerar espaço*/
+}
+/*Container, a caixa com as informações*/ 
+.container{
+    max-width: 800px; /*Mexo no tamanho da caixa principal*/
+    margin: 0 auto; /*auto - o navegador calcula automaticamente um valor proporcional centralizado na horizontal*/ 
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+#main-header{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    gap: 30px; /*Distancia horizontal de cada item*/
+    display: flex;  /*Ele organiza itens dentro de um container*/
+    align-items: center; /*Alinha os itens*/
+}
+#main-header h1{
+    /*em = Unidade de medida relativa*/
+    font-size: 2.5em; /* Define o tamanho da fonte do título. Um valor maior dá mais destaque ao texto. */
+    margin-bottom: 10px; /* Adiciona um espaço abaixo do título, separando do conteúdo seguinte. */
+    font-weight: 300; /* Define a espessura da fonte*/
+}
+img{
+    border-radius: 10px; /* Arredonda os cantos */
+    border: 4px solid rgba(0, 0, 3242, 324); /* Borda sólida*/
+}
+address{
+    font-style: normal;/* Deixa o texto em itálico */
+    
+}
+address p{
+    font-size: 1.1em;
+    margin-bottom: 8px;/* Adiciona espaçamento abaixo de cada parágrafo para separar visualmente os blocos de informação. */
+}
+article{
+    padding: 60px;
+}
+h2{
+    font-size: 1.8em; /* Define o tamanho da fonte do subtítulo. */
+    color: #444; /* Define a cor do texto.*/
+    margin-bottom: 30px;/* Adiciona espaço abaixo do h2 */
+    text-align: center; /* Alinha o texto no centro*/
+    font-weight: 300;/* Define o peso da fonte. 600 é um semi-bold, mais leve que bold (700), mas ainda com destaque. */
+}
+ol > li {
+    list-style: none; /* Remove a bolinha/números padrão da lista */
+    counter-increment: section-counter; /* Criando um novo contador*/
+    margin-bottom: 30px; /* Espaço entre os itens */
+    position: relative; /* Permite posicionar elementos internos */
+    padding: 25px; /* Espaçamento interno */
+    background-color: #f8d6dd; /* Fundo cinza claro */
+    border-radius: 8px; /* Cantos arredondados */
+    border-left: 5px solid #667eea; /* Linha decorativa na esquerda */
+}
+ol > li::before{
+    content: counter(section-counter); /*Exibe o numero com estilo personalizado*/
+    position: absolute;     /* Permite posicionar em relação ao <li> */
+    left: -15px;             /* Afasta da borda esquerda */
+    top: -15px;               /* Centraliza verticalmente */
+    background: #667eea;    /* Fundo roxo */
+    color: white;           /* Texto branco */
+    width: 35px;            /* Largura do círculo */
+    height: 35px;           /* Altura do círculo */
+    border-radius: 50%;     /* Deixa em formato circular */
+    display: flex;          /* Flexbox para centralizar */
+    align-items: center;    /* Alinha verticalmente o número */
+    justify-content: center;/* Alinha horizontalmente o número */
+    font-weight: bold;      /* Número em negrito */
+    font-size: 1.2em;        /* Tamanho da fonte */
+}
+section{
+    background-color: #d4e1e1; /* Cor de fundo clara para destacar a seção */
+    padding: 20px; /* Espaçamento interno entre borda e conteúdo */
+    margin: 20px; /* Espaço externo abaixo de cada seção */
+    border-radius: 2px; /* Bordas arredondadas para suavizar a caixa */
+    box-shadow:  0 0 8px rgba(0, 0, 0, 0.3); /* Sombra leve para dar profundidade */
+}
+a{
+    color: blue;
+    text-decoration: none;
+    border-bottom: 2px solid #c694f7;
+}
+a:hover{
+    color: #3caf50;
+    border-bottom-style: dashed; /*Deixa a linha do border bottom tracejada*/
+}
+.titulo-formacao {
+    font-size: 20px;        
+    font-weight: 600;       
+    color: #333;            
+    margin-bottom: 10px;    
+    transition: all 0.3s ease; /* Suaviza todas as mudanças */
+    cursor: pointer;      /*Faz o efeito do cursor ficar de ponteiro*/  
+}
+
+.titulo-formacao:hover {
+    color: #764ba2;   /* Muda a cor do texto */
+    transform: scale(1.05);    /* Aumenta levemente o tamanho (zoom suave) */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Adiciona sombra no texto para destaque */
+}
+section p{
+    color: rgb(0, 0, 114); /*Muda o a cor do texto*/
+}

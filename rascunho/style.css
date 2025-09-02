@@ -1,0 +1,58 @@
+
+/*Seletor genérico ou seletor reset universal*/
+*{
+    padding: 20px;
+}
+
+body{
+    background: #ff20e1;
+}
+p{
+    color: aqua;
+}
+/*seletor de tag por agrupamento*/
+h1,h2,h3{
+    color: red;
+}
+/*Seletor de classe*/
+.center{
+    text-align: center;
+}
+.vermelho{
+    color: red;
+}
+
+/*Seletor de classe e tag*/
+p.verde{
+    color: green;
+}
+/*Seletores de evento ou pseudoclasses*/
+h1:hover{
+    background-color: yellow;
+}
+/*Link não viisitado ficará na cor vermelha*/
+a:link{
+    color: red;
+}
+/*Link visitado ficará com fonte verde*/
+a:visited{
+    color: green;
+}
+a:hover{
+    color: blue;
+}
+/*Seletores combinados ou descendentes*/
+/* div p{
+    background-color: yellow;
+} */
+ /*Seletores filhos*/
+div > p{
+    background-color: yellow;
+}
+/*seletor id*/
+#capitulo1{
+    color: red;
+}
+#capitulo2{
+    color: green;
+}
